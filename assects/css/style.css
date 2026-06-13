@@ -1,0 +1,37 @@
+:root {
+  ---famifontly: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+}
+body{
+  font-family: var(--font-family);
+}
+
+/*navbar start */
+#nav ul li a {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 200%;
+  color: #353535;
+  text-transform: uppercase;
+  padding: 18px 22.5px;
+  position: relative;
+}
+#nav ul li a::after{
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 1px;
+  background-color: #353535;
+  left: 0;
+  bottom: 0;
+  visibility: hidden;
+  transition: 0.2s ease;
+}
+#nav ul li a:hover::after {
+  visibility: visible;
+  opacity: 1;
+  width: 100%;
+}
+/*navbar end */
